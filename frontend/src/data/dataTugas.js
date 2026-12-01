@@ -1,0 +1,42 @@
+export const assignments = [
+  {
+    subject: "Keamanan Jaringan & Siber",
+    title: "Praktik Konfigurasi Routing Dinamis OSPF Single Area",
+    teacher: "Agus Tiyono, S.T.",
+    given: "12 Nov 2024",
+    deadline: "19 Nov 2024, 15:00 WIB",
+    status: "Belum Dikerjakan",
+  },
+  {
+    subject: "Pemrograman Web",
+    title: "Implementasi REST API Client-Server dengan Express",
+    teacher: "Bambang Susanto, S.Kom.",
+    given: "10 Nov 2024",
+    deadline: "18 Nov 2024, 23:59 WIB",
+    status: "Sedang Dikerjakan",
+  },
+  {
+    subject: "Administrasi Jaringan & Fiber Optik",
+    title: "Setup Firewall IPTables & Filter Port",
+    teacher: "Dewi Ratna, S.Kom.",
+    given: "8 Nov 2024",
+    deadline: "16 Nov 2024, 20:00 WIB",
+    status: "Belum Dikerjakan",
+  },
+  {
+    subject: "Desain UI/UX Aplikasi",
+    title: "Desain Wireframe UI/UX Aplikasi Taruna",
+    teacher: "Sri Mulyani, M.Pd.",
+    given: "4 Nov 2024",
+    deadline: "14 Nov 2024, 23:59 WIB",
+    status: "Selesai",
+  },
+  {
+    subject: "Teknik Jaringan Fiber Optik",
+    title: "Kalkulasi Subnetting IPv4 CIDR /24 - /28",
+    teacher: "Agus Tiyono, S.T.",
+    given: "1 Nov 2024",
+    deadline: "5 Nov 2024, 23:59 WIB",
+    status: "Selesai",
+  },
+];
